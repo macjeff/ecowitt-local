@@ -1,5 +1,7 @@
 # EcoWitt Local
 
+**FULLY COMPATIBLE WITH NEW EISY PLUGINS**
+
 **Version 1.7.0**
 
 A plugin for Universal Devices eisy. Your Ecowitt weather station, read directly over your home network. No cloud, no account, no password.
