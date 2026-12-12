@@ -1,8 +1,12 @@
 # EcoWitt Local
 
+**Version 1.7.0**
+
 A plugin for Universal Devices eisy. Your Ecowitt weather station, read directly over your home network. No cloud, no account, no password.
 
 **Note for ST-EcoWitt users:** ST-EcoWitt is no longer being developed and will soon be removed from the store. EcoWitt Local creates its own new devices, so update any programs that used the old ones.
+
+**Requires:** an Ecowitt GW1100 or newer gateway (GW1100, GW1200, GW2000, GW3000) with current firmware. Only tested on the GW1200B.
 
 ## What it does
 EcoWitt Local reads your Ecowitt weather gateway directly over your own network and turns its sensors into eisy devices you can see in UD Mobile and use in programs. Nothing goes to the internet: no cloud, no account, no API key and no password. It keeps working when your internet is down. It only reads from the gateway and never changes a setting on it.
@@ -15,9 +19,11 @@ Use it to, for example:
 
 ## What you get
 - **Weather Station:** outside temperature, humidity, pressure, wind speed and direction, rain rate and solar radiation
+- **Rain Totals:** rain today, this event, this week, this month and this year
+- **Sun and Wind:** UV index, wind gust, feels like temperature and dew point
 - **Indoor Console:** the temperature and humidity at the gateway's own sensor
-- **Remote Indoor Sensors** (channels 1-4): temperature, humidity and battery
-- **Soil Sensors** (channels 1-5): soil moisture and battery
+- **Remote Indoor Sensors** (channels 1-8): temperature, humidity and battery
+- **Soil Sensors** (channels 1-16): soil moisture and battery
 - **Controller:** connection status and a Restart Plugin command
 
 Readings update every 60 seconds.
@@ -25,9 +31,10 @@ Readings update every 60 seconds.
 Readings are shown in US units (°F, mph, inHg, inches per hour) even if your gateway is set to metric; the plugin converts them.
 
 ## Before you install
-- An Ecowitt gateway on the same network as your eisy. Built and tested on a **GW1200B**. Other models that offer the same local page may work but have not been tested.
+- An Ecowitt **GW1100 or newer** gateway on the same network as your eisy. Only tested on the **GW1200B**.
+- Lightning, leak, air quality, CO2 and probe temperature sensors are not supported.
 - Your sensors already showing in the Ecowitt app.
-- UV index is not provided.
+- Rain, UV and wind values need the matching outdoor sensor; without it they stay at 0.
 
 ## Setup
 1. **Find the gateway's IP address.** Either open your router's app or web page and look in the list of connected devices for a name starting with `GW1200` (or your model), or look in the Ecowitt app under your gateway's device information. It looks like `192.168.1.50`.
@@ -44,6 +51,9 @@ Readings are shown in US units (°F, mph, inHg, inches per hour) even if your ga
 
 ## Please note
 The local page this plugin reads is not officially documented by Ecowitt, so a gateway firmware update could change it. This plugin is not made or endorsed by Ecowitt.
+
+## Changes
+- **1.7.0:** first store release. Weather, rain totals, sun and wind, indoor and soil sensors.
 
 ## Support
 Questions or problems: open an **Issue** on this GitHub page.
