@@ -2,7 +2,7 @@
 
 **FULLY COMPATIBLE WITH NEW EISY PLUGINS**
 
-**Version 1.7.0**
+**Version 1.7.1**
 
 A plugin for Universal Devices eisy. Your Ecowitt weather station, read directly over your home network. No cloud, no account, no password.
 
@@ -64,3 +64,13 @@ Questions or problems: open an **Issue** on this GitHub page.
 
 ## License
 See [LICENSE.md](LICENSE.md).
+
+## Changelog
+
+### 1.7.1 - 12/17/2026
+- Fewer false alarms: one missed reading no longer shows a message.
+- A message appears only after the gateway misses 3 readings in a row, and suggests a restart only if it stays.
+- The message clears by itself when the gateway answers again.
+
+### 1.7.0 - 12/14/2026
+- First store release.
