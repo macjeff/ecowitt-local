@@ -2,8 +2,6 @@
 
 NEW in 1.8: Now supports UD Mobile and Alexa direct alerts (requires the [Alexa Devices plugin](https://github.com/macjeff/alexa-devices-eisy)).
 
-**FULLY COMPATIBLE WITH NEW EISY PLUGINS**
-
 **Version 1.7.1**
 
 A plugin for Universal Devices eisy. Your Ecowitt weather station, read directly over your home network. No cloud, no account, no password.
@@ -102,3 +100,5 @@ See [LICENSE.md](LICENSE.md).
 
 ### 1.7.0 - 12/14/2026
 - First store release.
+
+**FULLY COMPATIBLE WITH NEW EISY PLUGINS**
